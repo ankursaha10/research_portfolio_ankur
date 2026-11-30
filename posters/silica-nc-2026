@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CNS2026 | Research Presentation</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            color: #263445;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 30px 22px;
+        }
+
+        header {
+            background: #172b46;
+            color: white;
+            padding: 65px 20px;
+        }
+
+        header .container {
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+
+        .tag {
+            color: #8ed5c1;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: clamp(27px, 4vw, 42px);
+            line-height: 1.25;
+            max-width: 850px;
+        }
+
+        header p {
+            color: #d4deeb;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin: 25px 0;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #172b46;
+            margin-top: 0;
+        }
+
+        .figures {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .figure {
+            border: 1px solid #e3e8ef;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .figure img {
+            width: 100%;
+            display: block;
+            object-fit: contain;
+        }
+
+        .figure p {
+            padding: 0 14px;
+            font-size: 14px;
+        }
+
+        .poster-link {
+            display: inline-block;
+            background: #176b87;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 7px;
+        }
+
+        a.back {
+            color: #8ed5c1;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #64748b;
+        }
+
+        @media(max-width: 650px) {
+            .figures {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+
+        <a class="back" href="../../index.html">
+            ← Back to Research Portfolio
+        </a>
+
+        <p class="tag">CONFERENCE PRESENTATION · CNS2026</p>
+
+        <h1>
+            Small-Angle Scattering Reveals
+            Bio-polymer Encapsulation within
+            Spray-dried Microgranules
+        </h1>
+
+        <p>
+            8th Conference on Neutron Scattering | CNS2026
+        </p>
+
+        <p>
+            Research on hierarchical silica–nanocellulose
+            structures and polymer encapsulation.
+        </p>
+
+    </div>
+</header>
+
+<main class="container">
+
+    <section>
+        <h2>Research Overview</h2>
+
+        <p>
+            This work investigates the hierarchical organisation
+            of nanocellulose within spray-dried silica-based
+            microgranules, focusing on the structural mechanisms
+            responsible for bio-polymer encapsulation during
+            rapid solvent evaporation.
+        </p>
+    </section>
+
+    <section>
+        <h2>Abstract</h2>
+
+        <p>
+            Spray drying provides a route to engineer hierarchical
+            particulate structures through rapid solvent evaporation
+            and non-equilibrium particle assembly. Understanding how
+            bio-polymers organise within nanoparticle-rich droplets
+            is essential for controlling the internal architecture
+            and functional properties of the resulting microgranules.
+
+            Here, silica–nanocellulose composite microgranules are
+            investigated to elucidate the structural organisation
+            and encapsulation of nanocellulose within silica-rich
+            assemblies. Small-angle X-ray and neutron scattering,
+            including contrast-sensitive measurements, are combined
+            with electron microscopy and particle-packing simulations
+            to examine the multiscale organisation of the composites.
+
+            The results provide insight into the hierarchical
+            distribution of nanocellulose and silica, connecting
+            nanoscale particle interactions with the formation
+            of larger-scale microgranule architecture.
+        </p>
+    </section>
+
+    <section>
+        <h2>Scientific Figures</h2>
+
+        <div class="figures">
+
+            <div class="figure">
+                <img src="../../assets/cns2026/fig1.png"
+                     alt="SAXS and SANS results">
+                <p>Figure 1. Small-angle scattering analysis.</p>
+            </div>
+
+            <div class="figure">
+                <img src="../../assets/cns2026/fig2.png"
+                     alt="FESEM morphology">
+                <p>Figure 2. Morphological characterisation.</p>
+            </div>
+
+            <div class="figure">
+                <img src="../../assets/cns2026/fig3.png"
+                     alt="Particle packing simulation">
+                <p>Figure 3. Hierarchical particle-packing model.</p>
+            </div>
+
+            <div class="figure">
+                <img src="../../assets/cns2026/fig4.png"
+                     alt="Functional characterisation">
+                <p>Figure 4. Functional characterisation.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Conference Poster</h2>
+
+        <p>
+            Explore the complete research poster presented
+            at CNS2026.
+        </p>
+
+        <a class="poster-link"
+           href="../../assets/cns2026/poster.pdf"
+           target="_blank">
+            View Full Poster (PDF) →
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    Research Portfolio | CNS2026
+</footer>
+
+</body>
+</html>
